@@ -9,29 +9,33 @@
 </head>
 <body>
 	<header class="header">
-		<nav class="logo">
+		<div class="logo">
 			<span><i class="fa-solid fa-code"></i></span>
 			<a href="#">DevPortfolio</a>
+		</div>
 		
-		<div class="nav_bar">
-			<a href="#" class="active">Home</a>
-			<a href="#">About</a>
-			<a href="#">Skill</a>
-			<a href="#">Project</a>
-			<a href="#">Experience</a>
-			<a href="#">Contact</a>
-		</div>
-
-		<div class="nav_right">
-			<span><i class="fa-regular fa-moon"></i></span>
-			<div class="resume">
-			<a href="#">Download resume</a>
-			</div>
-		</div>
+		<nav class="nav_bar">
+			<ul>
+				<li><a href="#" class="active">Home</a></li>
+				<li><a href="#">About</a></li>
+				<li><a href="#">Skill</a></li>
+				<li><a href="#">Project</a></li>
+				<li><a href="#">Experience</a></li>
+				<li><a href="#">Contact</a></li>
+			</ul>
 		</nav>
 
-		<main class="hero_page">
-			<p class="text">Hi there! I'm</p>
+		<div class="nav_right">
+			<button type="button" aria-label="Toggle Dark Mode">
+				<i class="fa-regular fa-moon"></i>
+			</button>
+			<a href="#" class="resume">Download resume</a>
+		</div>
+	</header>
+
+	<main class="hero_page">
+			<section class="hero_content">
+				<p class="text">Hi there! I'm</p>
 			<h1 class="name">Prosenjit Halder <span>
 				Full Stack Developer
 			</span> </h1>
@@ -39,26 +43,22 @@
 				"I build responsive, user-friendly websites and web applications that deliver great user experiences."
 			</p>
 
-		<section class="button">
-			<button class="btn_work">View My Work</button>
-			<button class="btn_contact">Contact Me</button>
-		</section>
+		<div class="button_group]">
+			<a href="#projects" class="btn_work">View My Work</a>
+			<a href="#contact" class="btn_contact">Contact Me</a>
+		</div>
 
-		<section class="social_icon">
-			<div class="icon">
-				<i class="fa-brands fa-github"></i>
-				<i class="fa-brands fa-linkedin"></i>
-				<i class="fa-brands fa-x-twitter"></i>
-				<i class="fa-brands fa-youtube"></i>
+			<div class="social_icon">
+				<a href="#" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+				<a href="#" aria-label="Linkedin"><i class="fa-brands fa-linkedin"></i></a>
+				<a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+				<a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
 			</div>
-		</section>
-
-		<section class="image">
-			<img src="Image/Portfolio_image.jpg" alt="Portfolio Image">
-		</section>
-
+			</section>
+		
+		<figure class="image">
+			<img src="Image/Portfolio_image.jpg " alt="Portfolio Image" width="300">
+		</figure>
 		</main>
-	</header>
-	
 </body>
 </html>
