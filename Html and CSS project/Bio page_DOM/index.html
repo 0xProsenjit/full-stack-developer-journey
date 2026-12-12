@@ -72,8 +72,12 @@
 		</main>
 
 		<footer class="footer">
-			<form>
-				<input id="email" placeholder="Enter your mail" required>
+			<form class="bio_newsletter_form">
+				<input class="bio_newsletter__input" id="email" type="email" name="email" inputmode="email" autocomplete="email" spellcheck="false"  aria-label="Email address" placeholder="Email address" required>
+				
+				<button class="bio_newsletter__submit" type="submit">
+					<span>Subscribe</span>
+				</button>
 			</form>
 		</footer>
 </body>
