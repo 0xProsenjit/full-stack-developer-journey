@@ -24,3 +24,33 @@ if (user === '') {
 } else {
   console.log('Credential not match');
 }
+
+//null & undefined
+const rahim = null;
+const karim = undefined;
+const equalCheck = rahim == karim; //true
+const equalTest = rahim === karim; //false
+console.log(equalCheck);
+console.log(equalTest);
+
+// undefined
+function greet(name) {
+  return name;
+}
+console.log(greet());
+
+// Nullish Coalescing
+const number = 0;
+// const number = null; //10
+const count = number ?? 10; //0
+// const count = number || 10; //10
+console.log(count);
+
+// Optional Chaining 
+const users = {
+  name: 'John',
+  address: 'london',
+};
+
+const verify = users?.address?.phone;
+console.log(verify);
